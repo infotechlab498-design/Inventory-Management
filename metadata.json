@@ -1,0 +1,6 @@
+{
+  "name": "STORECORE — Project Inventory Management",
+  "description": "Project-based construction store and inventory management system with strict FIFO batch valuation and project isolation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
